@@ -1,6 +1,6 @@
 // server.js — ChatMBR standalone HTTP server (SillyDev friendly)
 //
-// Zero dependencies. Requires Node.js 18+ (global fetch).
+// Zero dependencies. Node.js 22+ recommended (ES modules, global fetch, built-in .env loading).
 // Wraps the serverless-style handler in chat.js as an always-on server.
 //
 // Env vars (from the panel or a .env file next to server.js):
